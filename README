@@ -1,0 +1,15 @@
+Functional Requirements
+
+1. CreateShortURL(longURL string)
+   - Returns shortUrl string
+   - Expires
+2. FetchShortURL(shortURL string)
+   - Redirects to corresponding longURL
+
+Short URL Format
+\*metrics from bit.ly
+
+600 million creations/mo = 7.2 billion creations/yr = 720 billion creation/century
+
+If we let each url contain a-z and 0-9 we have 36 choices per character
+using 8 character, we have 36^8 = 3 trillion possibilties
